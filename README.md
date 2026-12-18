@@ -50,3 +50,7 @@ git clone git@github.com:AlexGonRod/agent-skills.git ~/agent-skills
 | `crew-ai-skill-improver` | Audit and upgrade existing skills |
 | `ui-design` | Usable web and product interfaces |
 | `crew-ai-work-unit-commits` | Commits as reviewable work units |
+| `crew-backlog` | Turn an idea into a vertical story backlog |
+| `crew-guidelines` | Decide where each project fact belongs |
+| `crew-pair` | Pair-program test-first, one step at a time |
+| `crew-story` | Refine a story with acceptance criteria and a plan |
