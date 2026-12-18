@@ -5,6 +5,18 @@ with a `SKILL.md` plus optional `references/` loaded on demand.
 
 ## Install
 
+### Claude Code, Pi and OpenCode (one-liner)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/AlexGonRod/agent-skills/main/install.sh | bash
+```
+
+Clones or updates the repo in `~/.local/share/agent-skills` and symlinks every
+skill into Claude Code (`~/.claude/skills`), Pi (`~/.pi/agent/skills`) and
+OpenCode (`~/.config/opencode/skills`). Re-run it to update. From a clone,
+`./install.sh` uses that checkout and `./install.sh --uninstall` removes the
+symlinks. Needs `bash` and `git`.
+
 ### Pi (as a package)
 
 ```bash
@@ -23,7 +35,8 @@ This also copies the skills into `~/.agents/skills/` and records them in
 ### Local development
 
 ```bash
-ln -s ~/agent-skills/skills/<name> ~/.agents/skills/<name>
+git clone git@github.com:AlexGonRod/agent-skills.git ~/agent-skills
+~/agent-skills/install.sh
 ```
 
 ## Skills
@@ -37,3 +50,7 @@ ln -s ~/agent-skills/skills/<name> ~/.agents/skills/<name>
 | `crew-ai-skill-improver` | Audit and upgrade existing skills |
 | `ui-design` | Usable web and product interfaces |
 | `crew-ai-work-unit-commits` | Commits as reviewable work units |
+| `crew-backlog` | Turn an idea into a vertical story backlog |
+| `crew-guidelines` | Decide where each project fact belongs |
+| `crew-pair` | Pair-program test-first, one step at a time |
+| `crew-story` | Refine a story with acceptance criteria and a plan |
